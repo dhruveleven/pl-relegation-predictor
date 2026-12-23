@@ -1,0 +1,7 @@
+{
+  "half_life": 120.0,
+  "sd": 1.0,
+  "sot_weight": 0.15,
+  "odds_weight": 0.5,
+  "drift": 0.0
+}

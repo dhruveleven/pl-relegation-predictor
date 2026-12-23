@@ -1,0 +1,423 @@
+15:29:18  setup: installing packages
+15:30:42  CHECK sanity tests
+15:30:42    one fit: 0.15s, home advantage x1.23 goals, rho -0.06
+15:30:42    2015/16: 160 known + 220 to play, games per team 16-16
+15:30:43    one simulation run (10,000 seasons): 1.3s
+15:30:46    simulator vs exact expected points: largest gap 0.077
+15:30:46    2015/16 strongest: Man City, Arsenal, Man United, Liverpool | weakest: West Brom, Newcastle, Sunderland, Aston Villa
+15:30:46  CHECK passed
+15:30:53  TUNE 75 settings x 16 seasons (test seasons are not touched)
+15:31:02    match model: season 2002 done (1/16)
+15:31:03    match model: season 2005 done (2/16)
+15:31:03    match model: season 2004 done (3/16)
+15:31:03    match model: season 2006 done (4/16)
+15:31:03    match model: season 2008 done (5/16)
+15:31:03    match model: season 2009 done (6/16)
+15:31:03    match model: season 2003 done (7/16)
+15:31:03    match model: season 2007 done (8/16)
+15:31:10    match model: season 2010 done (9/16)
+15:31:10    match model: season 2011 done (10/16)
+15:31:11    match model: season 2012 done (11/16)
+15:31:11    match model: season 2015 done (12/16)
+15:31:11    match model: season 2016 done (13/16)
+15:31:11    match model: season 2014 done (14/16)
+15:31:11    match model: season 2013 done (15/16)
+15:31:12    match model: season 2017 done (16/16)
+15:31:12    best: {'half_life': 300, 'sd': 0.4, 'sot_weight': 0.0}, match log loss 0.9662 (always guessing average rates: 1.0577)
+15:31:12    best score by half_life: {120: 0.9708, 200: 0.9673, 300: 0.9662, 450: 0.9664, 700: 0.9671}
+15:31:12    best score by sd: {0.15: 0.9756, 0.25: 0.969, 0.4: 0.9662}
+15:31:12    best score by sot_weight: {0.0: 0.9662, 0.3: 0.9672, 0.5: 0.9694, 0.7: 0.9729, 0.9: 0.9776}
+15:31:25    simulation: season 2004 done (1/16)
+15:31:26    simulation: season 2002 done (2/16)
+15:31:26    simulation: season 2006 done (3/16)
+15:31:28    simulation: season 2007 done (4/16)
+15:31:28    simulation: season 2003 done (5/16)
+15:31:30    simulation: season 2009 done (6/16)
+15:31:31    simulation: season 2005 done (7/16)
+15:31:31    simulation: season 2008 done (8/16)
+15:31:40    simulation: season 2014 done (9/16)
+15:31:41    simulation: season 2013 done (10/16)
+15:31:41    simulation: season 2011 done (11/16)
+15:31:43    simulation: season 2012 done (12/16)
+15:31:43    simulation: season 2010 done (13/16)
+15:31:45    simulation: season 2017 done (14/16)
+15:31:45    simulation: season 2016 done (15/16)
+15:31:45    simulation: season 2015 done (16/16)
+15:31:45    relegation log loss by strength drift: {0.0: 0.2264, 0.05: 0.2272, 0.1: 0.2288, 0.15: 0.231, 0.2: 0.2338} -> 0.0
+15:31:46    tuning-season scores (optimistic for the simulation, as it was tuned here):
+       model  correct  of  log_loss  brier
+     bottom3       28  48    1.1514 0.1250
+logit_points       27  48    0.2540 0.0818
+  logit_full       30  48    0.2284 0.0736
+  simulation       28  48    0.2264 0.0747
+15:31:46  TUNE done, settings locked
+15:31:58  TUNE 64 settings x 16 seasons (test seasons are not touched)
+15:32:06    match model: season 2002 done (1/16)
+15:32:06    match model: season 2005 done (2/16)
+15:32:06    match model: season 2004 done (3/16)
+15:32:07    match model: season 2009 done (4/16)
+15:32:07    match model: season 2003 done (5/16)
+15:32:07    match model: season 2008 done (6/16)
+15:32:07    match model: season 2006 done (7/16)
+15:32:07    match model: season 2007 done (8/16)
+15:32:13    match model: season 2010 done (9/16)
+15:32:13    match model: season 2012 done (10/16)
+15:32:13    match model: season 2011 done (11/16)
+15:32:13    match model: season 2013 done (12/16)
+15:32:14    match model: season 2015 done (13/16)
+15:32:14    match model: season 2016 done (14/16)
+15:32:14    match model: season 2014 done (15/16)
+15:32:14    match model: season 2017 done (16/16)
+15:32:15    best: {'half_life': 300, 'sd': 1.0, 'sot_weight': 0.15}, match log loss 0.9644 (always guessing average rates: 1.0577)
+15:32:15    best score by half_life: {200: 0.9647, 300: 0.9644, 450: 0.9653, 700: 0.9664}
+15:32:15    best score by sd: {0.25: 0.969, 0.4: 0.9662, 0.6: 0.965, 1.0: 0.9644}
+15:32:15    best score by sot_weight: {0.0: 0.9648, 0.15: 0.9644, 0.3: 0.9647, 0.5: 0.9661}
+15:32:27    simulation: season 2004 done (1/16)
+15:32:29    simulation: season 2002 done (2/16)
+15:32:29    simulation: season 2006 done (3/16)
+15:32:31    simulation: season 2007 done (4/16)
+15:32:31    simulation: season 2003 done (5/16)
+15:32:34    simulation: season 2009 done (6/16)
+15:32:35    simulation: season 2005 done (7/16)
+15:32:35    simulation: season 2008 done (8/16)
+15:32:42    simulation: season 2014 done (9/16)
+15:32:43    simulation: season 2013 done (10/16)
+15:32:45    simulation: season 2011 done (11/16)
+15:32:46    simulation: season 2012 done (12/16)
+15:32:47    simulation: season 2010 done (13/16)
+15:32:48    simulation: season 2017 done (14/16)
+15:32:49    simulation: season 2016 done (15/16)
+15:32:49    simulation: season 2015 done (16/16)
+15:32:49    relegation log loss by strength drift: {0.0: 0.223, 0.05: 0.2239, 0.1: 0.225, 0.15: 0.2281, 0.2: 0.2316} -> 0.0
+15:32:49    tuning-season scores (optimistic for the simulation, as it was tuned here):
+       model  correct  of  log_loss  brier
+     bottom3       28  48    1.1514 0.1250
+logit_points       27  48    0.2540 0.0818
+  logit_full       30  48    0.2284 0.0736
+  simulation       28  48    0.2230 0.0735
+15:32:49  TUNE done, settings locked
+15:33:05  TUNE 45 settings x 16 seasons (test seasons are not touched)
+15:33:11    match model: season 2002 done (1/16)
+15:33:12    match model: season 2003 done (2/16)
+15:33:12    match model: season 2004 done (3/16)
+15:33:13    match model: season 2005 done (4/16)
+15:33:13    match model: season 2009 done (5/16)
+15:33:13    match model: season 2006 done (6/16)
+15:33:13    match model: season 2008 done (7/16)
+15:33:13    match model: season 2007 done (8/16)
+15:33:16    match model: season 2010 done (9/16)
+15:33:17    match model: season 2011 done (10/16)
+15:33:17    match model: season 2012 done (11/16)
+15:33:18    match model: season 2013 done (12/16)
+15:33:18    match model: season 2016 done (13/16)
+15:33:18    match model: season 2014 done (14/16)
+15:33:18    match model: season 2015 done (15/16)
+15:33:19    match model: season 2017 done (16/16)
+15:33:19    best: {'half_life': 300, 'sd': 4.0, 'sot_weight': 0.15}, match log loss 0.9641 (always guessing average rates: 1.0577)
+15:33:19    best score by half_life: {200: 0.9641, 300: 0.9641, 450: 0.9651}
+15:33:19    best score by sd: {0.4: 0.9662, 0.6: 0.965, 1.0: 0.9644, 2.0: 0.9642, 4.0: 0.9641}
+15:33:19    best score by sot_weight: {0.0: 0.9645, 0.15: 0.9641, 0.3: 0.9641}
+15:33:33    simulation: season 2004 done (1/16)
+15:33:33    simulation: season 2006 done (2/16)
+15:33:34    simulation: season 2007 done (3/16)
+15:33:35    simulation: season 2002 done (4/16)
+15:33:35    simulation: season 2003 done (5/16)
+15:33:38    simulation: season 2009 done (6/16)
+15:33:39    simulation: season 2008 done (7/16)
+15:33:40    simulation: season 2005 done (8/16)
+15:33:47    simulation: season 2014 done (9/16)
+15:33:47    simulation: season 2013 done (10/16)
+15:33:50    simulation: season 2011 done (11/16)
+15:33:52    simulation: season 2012 done (12/16)
+15:33:53    simulation: season 2010 done (13/16)
+15:33:53    simulation: season 2016 done (14/16)
+15:33:53    simulation: season 2015 done (15/16)
+15:33:53    simulation: season 2017 done (16/16)
+15:33:54    relegation log loss by strength drift: {0.0: 0.2237, 0.05: 0.2243, 0.1: 0.2251, 0.15: 0.2274, 0.2: 0.2316} -> 0.0
+15:33:54    tuning-season scores (optimistic for the simulation, as it was tuned here):
+       model  correct  of  log_loss  brier
+     bottom3       28  48    1.1514 0.1250
+logit_points       27  48    0.2540 0.0818
+  logit_full       30  48    0.2284 0.0736
+  simulation       28  48    0.2237 0.0738
+15:33:54  TUNE done, settings locked
+15:34:03  TUNE 64 settings x 16 seasons (test seasons are not touched)
+15:34:11    match model: season 2002 done (1/16)
+15:34:12    match model: season 2004 done (2/16)
+15:34:12    match model: season 2003 done (3/16)
+15:34:12    match model: season 2005 done (4/16)
+15:34:12    match model: season 2009 done (5/16)
+15:34:12    match model: season 2008 done (6/16)
+15:34:12    match model: season 2007 done (7/16)
+15:34:12    match model: season 2006 done (8/16)
+15:34:18    match model: season 2010 done (9/16)
+15:34:19    match model: season 2011 done (10/16)
+15:34:19    match model: season 2013 done (11/16)
+15:34:19    match model: season 2012 done (12/16)
+15:34:19    match model: season 2014 done (13/16)
+15:34:20    match model: season 2015 done (14/16)
+15:34:20    match model: season 2016 done (15/16)
+15:34:20    match model: season 2017 done (16/16)
+15:34:21    best: {'half_life': 300, 'sd': 1.0, 'sot_weight': 0.15}, match log loss 0.9644 (always guessing average rates: 1.0577)
+15:34:21    best score by half_life: {200: 0.9647, 300: 0.9644, 450: 0.9653, 700: 0.9664}
+15:34:21    best score by sd: {0.25: 0.969, 0.4: 0.9662, 0.6: 0.965, 1.0: 0.9644}
+15:34:21    best score by sot_weight: {0.0: 0.9648, 0.15: 0.9644, 0.3: 0.9647, 0.5: 0.9661}
+15:34:33    simulation: season 2004 done (1/16)
+15:34:35    simulation: season 2002 done (2/16)
+15:34:35    simulation: season 2006 done (3/16)
+15:34:36    simulation: season 2007 done (4/16)
+15:34:37    simulation: season 2003 done (5/16)
+15:34:40    simulation: season 2005 done (6/16)
+15:34:40    simulation: season 2009 done (7/16)
+15:34:40    simulation: season 2008 done (8/16)
+15:34:48    simulation: season 2014 done (9/16)
+15:34:49    simulation: season 2013 done (10/16)
+15:34:51    simulation: season 2011 done (11/16)
+15:34:52    simulation: season 2012 done (12/16)
+15:34:53    simulation: season 2010 done (13/16)
+15:34:54    simulation: season 2017 done (14/16)
+15:34:55    simulation: season 2016 done (15/16)
+15:34:55    simulation: season 2015 done (16/16)
+15:34:55    relegation log loss by strength drift: {0.0: 0.223, 0.05: 0.2239, 0.1: 0.225, 0.15: 0.2281, 0.2: 0.2316} -> 0.0
+15:34:55    tuning-season scores (optimistic for the simulation, as it was tuned here):
+       model  correct  of  log_loss  brier
+     bottom3       28  48    1.1514 0.1250
+logit_points       27  48    0.2540 0.0818
+  logit_full       30  48    0.2284 0.0736
+  simulation       28  48    0.2230 0.0735
+15:34:55  TUNE done, settings locked
+15:34:57  TEST locked settings {'half_life': 300, 'sd': 1.0, 'sot_weight': 0.15, 'drift': 0.0} on 2018-2025
+15:34:59    simulation: season 2022 done (1/8)
+15:34:59    simulation: season 2025 done (2/8)
+15:35:00    simulation: season 2019 done (3/8)
+15:35:00    simulation: season 2023 done (4/8)
+15:35:01    simulation: season 2024 done (5/8)
+15:35:01    simulation: season 2021 done (6/8)
+15:35:01    simulation: season 2020 done (7/8)
+15:35:01    simulation: season 2018 done (8/8)
+15:35:01    test scores (lower log loss and Brier are better):
+       model  correct  of  log_loss  brier
+     bottom3       18  24    0.6909 0.0750
+logit_points       18  24    0.1878 0.0586
+  logit_full       19  24    0.1681 0.0515
+  simulation       18  24    0.1704 0.0514
+15:35:01    simulation minus logit_points: log loss -0.0174 (95% range -0.0384 to +0.0149), better in 7 of 8 seasons
+15:35:01    simulation minus logit_full: log loss +0.0023 (95% range -0.0101 to +0.0155), better in 5 of 8 seasons
+15:35:01    calibration, logit_points:
+               teams  predicted  actual
+logit_points                           
+(-0.01, 0.05]     94       0.01    0.00
+(0.05, 0.2]       28       0.11    0.11
+(0.2, 0.4]        15       0.28    0.33
+(0.4, 0.6]         8       0.49    0.50
+(0.6, 0.8]         9       0.70    0.67
+(0.8, 1.0]         6       0.90    1.00
+15:35:01    calibration, logit_full:
+               teams  predicted  actual
+logit_full                             
+(-0.01, 0.05]    104       0.01    0.01
+(0.05, 0.2]       21       0.10    0.10
+(0.2, 0.4]        11       0.31    0.18
+(0.4, 0.6]         7       0.49    0.71
+(0.6, 0.8]         8       0.71    0.75
+(0.8, 1.0]         9       0.91    0.89
+15:35:01    calibration, simulation:
+               teams  predicted  actual
+simulation                             
+(-0.01, 0.05]    102       0.01    0.01
+(0.05, 0.2]       23       0.11    0.09
+(0.2, 0.4]         9       0.32    0.22
+(0.4, 0.6]         8       0.45    0.50
+(0.6, 0.8]        10       0.71    0.70
+(0.8, 1.0]         8       0.90    1.00
+15:35:01    2018/19 picks: OK Huddersfield 75%, OK Fulham 66%, x Burnley 44% | missed: Cardiff 35%
+15:35:01    2019/20 picks: OK Watford 86%, OK Norwich 74%, x Southampton 37% | missed: Bournemouth 17%
+15:35:01    2020/21 picks: OK Sheffield United 90%, OK West Brom 86%, OK Fulham 66%
+15:35:01    2021/22 picks: OK Norwich 85%, x Newcastle 73%, OK Watford 44% | missed: Burnley 42%
+15:35:01    2022/23 picks: x Nott'm Forest 80%, OK Southampton 47%, x Bournemouth 46% | missed: Leicester 2%, Leeds 20%
+15:35:01    2023/24 picks: OK Sheffield United 91%, OK Luton 84%, OK Burnley 67%
+15:35:01    2024/25 picks: OK Southampton 97%, OK Ipswich 68%, x Wolves 67% | missed: Leicester 38%
+15:35:01    2025/26 picks: OK Wolves 99%, OK Burnley 78%, OK West Ham 59%
+15:35:01  TEST done
+15:38:36  PREDICT 2026/27
+          team  position_md16  points  regression  simulation  exp_points  exp_position
+       Ipswich             19      12       0.842       0.779      31.716        18.541
+Crystal Palace             18      12       0.672       0.520      35.985        17.101
+      Coventry             15      16       0.551       0.474      37.026        16.820
+    Sunderland             16      14       0.285       0.438      37.235        16.620
+    Man United             20      11       0.219       0.228      41.127        14.972
+        Fulham             17      13       0.178       0.292      39.436        15.639
+          Hull              9      24       0.072       0.082      44.765        13.388
+       Everton             14      18       0.065       0.085      45.320        13.164
+ Nott'm Forest             13      18       0.051       0.047      47.330        12.218
+     Tottenham             12      20       0.022       0.043      47.494        12.115
+     Newcastle              8      25       0.012       0.002      57.033         7.930
+       Chelsea             10      23       0.010       0.004      55.646         8.515
+     Brentford              6      25       0.007       0.001      59.364         6.821
+   Bournemouth             11      23       0.005       0.005      54.252         9.161
+   Aston Villa              7      25       0.005       0.001      57.949         7.472
+         Leeds              5      27       0.003       0.000      59.771         6.753
+     Liverpool              4      29       0.001       0.000      66.530         4.442
+      Man City              2      31       0.000       0.000      72.527         2.828
+      Brighton              3      30       0.000       0.000      67.000         4.149
+       Arsenal              1      37       0.000       0.000      81.768         1.352
+15:38:36  log-odds effects (positive = more risk)
+                points_from_17th  goal_diff  sot_share  prev_ppg  promoted  remaining_opp_ppg
+team                                                                                         
+Ipswich                     1.84       1.16       1.05     -0.28      1.39               0.09
+Crystal Palace              1.84       1.09       1.15      0.37     -0.25               0.09
+Coventry                    0.98       1.16       0.73     -0.52      1.39               0.04
+Sunderland                  1.41       0.75       0.66      0.13     -0.25              -0.05
+Man United                  2.05       0.95      -0.14     -0.33     -0.25               0.00
+Fulham                      1.62       0.55      -0.14      0.18     -0.25               0.08
+Hull                       -0.75      -0.41       0.83     -0.04      1.39              -0.02
+Everton                     0.54       0.34      -0.01      0.26     -0.25               0.01
+15:38:36  raw features
+                points_from_17th  goal_diff  sot_share  prev_ppg  promoted  remaining_opp_ppg
+team                                                                                         
+Ipswich                       -1        -17       0.38      1.83         1               1.44
+Crystal Palace                -1        -16       0.37      1.18         0               1.44
+Coventry                       3        -17       0.42      2.07         1               1.40
+Sunderland                     1        -11       0.42      1.42         0               1.34
+Man United                    -2        -14       0.51      1.87         0               1.38
+Fulham                         0         -8       0.51      1.37         0               1.43
+Hull                          11          6       0.41      1.59         1               1.36
+Everton                        5         -5       0.50      1.29         0               1.38
+15:54:28  ODDS TUNE 120 settings x 16 seasons (test seasons are not touched)
+15:54:37    match model: season 2002 done (1/16)
+15:54:38    match model: season 2004 done (2/16)
+15:54:38    match model: season 2005 done (3/16)
+15:54:38    match model: season 2009 done (4/16)
+15:54:39    match model: season 2006 done (5/16)
+15:54:39    match model: season 2003 done (6/16)
+15:54:39    match model: season 2008 done (7/16)
+15:54:39    match model: season 2007 done (8/16)
+15:54:46    match model: season 2010 done (9/16)
+15:54:47    match model: season 2011 done (10/16)
+15:54:47    match model: season 2012 done (11/16)
+15:54:48    match model: season 2013 done (12/16)
+15:54:48    match model: season 2015 done (13/16)
+15:54:48    match model: season 2016 done (14/16)
+15:54:48    match model: season 2014 done (15/16)
+15:54:48    match model: season 2017 done (16/16)
+15:54:49    best: {'half_life': 120.0, 'sd': 1.0, 'sot_weight': 0.15, 'odds_weight': 0.5}, match log loss 0.9634; best without odds 0.9644
+15:54:49    best score by half_life: {60: 0.9642, 120: 0.9634, 200: 0.9635, 300: 0.9642, 450: 0.9652}
+15:54:49    best score by sd: {0.4: 0.9659, 1.0: 0.9634}
+15:54:49    best score by sot_weight: {0.0: 0.9635, 0.15: 0.9634}
+15:54:49    best score by odds_weight: {0.0: 0.9644, 0.25: 0.9636, 0.5: 0.9634, 0.75: 0.9635, 0.9: 0.9645, 1.0: 0.9655}
+15:55:00    simulation: season 2002 done (1/16)
+15:55:03    simulation: season 2006 done (2/16)
+15:55:04    simulation: season 2004 done (3/16)
+15:55:05    simulation: season 2009 done (4/16)
+15:55:07    simulation: season 2007 done (5/16)
+15:55:10    simulation: season 2003 done (6/16)
+15:55:10    simulation: season 2013 done (7/16)
+15:55:10    simulation: season 2008 done (8/16)
+15:55:11    simulation: season 2005 done (9/16)
+15:55:15    simulation: season 2011 done (10/16)
+15:55:18    simulation: season 2012 done (11/16)
+15:55:19    simulation: season 2014 done (12/16)
+15:55:21    simulation: season 2010 done (13/16)
+15:55:22    simulation: season 2017 done (14/16)
+15:55:22    simulation: season 2016 done (15/16)
+15:55:25    simulation: season 2015 done (16/16)
+15:55:26    relegation log loss by drift: {0.0: 0.228, 0.05: 0.2283, 0.1: 0.2301, 0.15: 0.2327, 0.2: 0.236} -> 0.0
+15:55:26    tuning-season scores:
+          model  correct  of  log_loss  brier
+        bottom3       28  48    1.1514 0.1250
+     logit_full       30  48    0.2258 0.0733
+     logit_odds       31  48    0.2247 0.0733
+simulation_odds       30  48    0.2280 0.0742
+15:55:26  ODDS TUNE done, settings locked
+15:55:33  ODDS TEST {'half_life': 120.0, 'sd': 1.0, 'sot_weight': 0.15, 'odds_weight': 0.5, 'drift': 0.0}
+15:55:37    simulation: season 2019 done (1/8)
+15:55:37    simulation: season 2022 done (2/8)
+15:55:37    simulation: season 2025 done (3/8)
+15:55:37    simulation: season 2018 done (4/8)
+15:55:37    simulation: season 2023 done (5/8)
+15:55:37    simulation: season 2021 done (6/8)
+15:55:37    simulation: season 2020 done (7/8)
+15:55:38    simulation: season 2024 done (8/8)
+15:55:38    test scores:
+          model  correct  of  log_loss  brier
+        bottom3       18  24    0.6909 0.0750
+     logit_full       19  24    0.1681 0.0515
+     logit_odds       19  24    0.1647 0.0504
+     simulation       18  24    0.1704 0.0514
+simulation_odds       18  24    0.1657 0.0507
+15:55:38    logit_odds minus logit_full: -0.0033 (95% range -0.0065 to +0.0004), better in 6/8 seasons; by season [-0.009, -0.002, 0.001, -0.008, 0.006, -0.002, -0.005, -0.008]
+15:55:38    simulation_odds minus simulation: -0.0046 (95% range -0.0274 to +0.0124), better in 4/8 seasons; by season [0.032, 0.0, 0.015, 0.004, -0.076, -0.001, -0.011, -0.0]
+15:55:38    simulation_odds minus logit_odds: +0.0010 (95% range -0.0264 to +0.0196), better in 3/8 seasons; by season [0.013, -0.003, 0.012, 0.025, -0.087, 0.019, 0.031, -0.003]
+15:55:38    simulation_odds minus logit_full: -0.0023 (95% range -0.0274 to +0.0152), better in 3/8 seasons; by season [0.004, -0.005, 0.013, 0.017, -0.081, 0.018, 0.026, -0.011]
+15:55:38    calibration, logit_odds:
+               teams  predicted  actual
+logit_odds                             
+(-0.01, 0.05]    103       0.01    0.00
+(0.05, 0.2]       23       0.10    0.13
+(0.2, 0.4]         9       0.30    0.11
+(0.4, 0.6]         8       0.50    0.75
+(0.6, 0.8]         7       0.70    0.71
+(0.8, 1.0]        10       0.91    0.90
+15:55:38    calibration, simulation_odds:
+                 teams  predicted  actual
+simulation_odds                          
+(-0.01, 0.05]       96       0.01    0.00
+(0.05, 0.2]         28       0.11    0.07
+(0.2, 0.4]           9       0.28    0.22
+(0.4, 0.6]          11       0.48    0.64
+(0.6, 0.8]          10       0.70    0.70
+(0.8, 1.0]           6       0.90    1.00
+15:55:38    relegated teams and strong picks:
+ season             team  relegated  logit_full  logit_odds  simulation  simulation_odds
+2018/19          Cardiff        1.0        0.44        0.48        0.35             0.36
+2018/19          Burnley        0.0        0.60        0.63        0.44             0.53
+2018/19     Huddersfield        1.0        0.39        0.43        0.75             0.61
+2018/19           Fulham        1.0        0.80        0.78        0.66             0.58
+2019/20      Bournemouth        1.0        0.16        0.17        0.17             0.21
+2019/20          Norwich        1.0        0.79        0.81        0.74             0.71
+2019/20          Watford        1.0        0.78        0.76        0.86             0.78
+2020/21           Fulham        1.0        0.55        0.56        0.66             0.56
+2020/21        West Brom        1.0        0.95        0.95        0.86             0.84
+2020/21 Sheffield United        1.0        0.90        0.90        0.90             0.89
+2021/22          Watford        1.0        0.46        0.49        0.44             0.44
+2021/22          Burnley        1.0        0.41        0.42        0.42             0.42
+2021/22        Newcastle        0.0        0.69        0.69        0.73             0.73
+2021/22          Norwich        1.0        0.90        0.91        0.85             0.80
+2022/23        Leicester        1.0        0.05        0.05        0.02             0.08
+2022/23            Leeds        1.0        0.17        0.16        0.20             0.19
+2022/23      Bournemouth        0.0        0.55        0.60        0.46             0.41
+2022/23    Nott'm Forest        0.0        0.87        0.88        0.80             0.66
+2022/23      Southampton        1.0        0.38        0.39        0.47             0.45
+2023/24            Luton        1.0        0.84        0.87        0.84             0.79
+2023/24          Burnley        1.0        0.77        0.75        0.67             0.71
+2023/24 Sheffield United        1.0        0.95        0.96        0.91             0.92
+2024/25        Leicester        1.0        0.60        0.62        0.38             0.48
+2024/25          Ipswich        1.0        0.62        0.64        0.68             0.63
+2024/25           Wolves        0.0        0.54        0.53        0.67             0.62
+2024/25      Southampton        1.0        0.97        0.97        0.97             0.93
+2025/26         West Ham        1.0        0.49        0.51        0.59             0.55
+2025/26          Burnley        1.0        0.84        0.87        0.78             0.84
+2025/26           Wolves        1.0        0.97        0.97        0.99             0.98
+15:55:38  ODDS TEST done
+15:55:42  ODDS PREDICT 2026/27
+          team  position_md16  points  market_rank  regression  regression_odds  simulation  simulation_odds  exp_points
+       Ipswich             19      12           18       0.842            0.845       0.779            0.705      32.138
+Crystal Palace             18      12           17       0.672            0.651       0.520            0.548      35.081
+      Coventry             15      16           19       0.551            0.596       0.474            0.496      36.328
+    Sunderland             16      14           16       0.285            0.310       0.438            0.376      38.081
+        Fulham             17      13           15       0.178            0.175       0.292            0.338      38.642
+    Man United             20      11            7       0.219            0.159       0.228            0.222      41.600
+          Hull              9      24           20       0.072            0.110       0.082            0.078      45.657
+       Everton             14      18           14       0.065            0.060       0.085            0.106      45.015
+ Nott'm Forest             13      18           12       0.051            0.043       0.047            0.066      47.292
+     Tottenham             12      20            8       0.022            0.015       0.043            0.038      49.264
+     Newcastle              8      25           13       0.012            0.011       0.002            0.004      56.034
+       Chelsea             10      23            4       0.010            0.006       0.004            0.005      56.793
+     Brentford              6      25            6       0.007            0.006       0.001            0.002      59.514
+   Aston Villa              7      25           11       0.005            0.005       0.001            0.003      57.437
+   Bournemouth             11      23            9       0.005            0.004       0.005            0.011      54.189
+         Leeds              5      27           10       0.003            0.003       0.000            0.001      59.612
+     Liverpool              4      29            3       0.001            0.001       0.000            0.000      66.848
+      Brighton              3      30            5       0.000            0.000       0.000            0.000      67.416
+      Man City              2      31            2       0.000            0.000       0.000            0.000      71.850
+       Arsenal              1      37            1       0.000            0.000       0.000            0.000      81.338

@@ -6,14 +6,22 @@ Predicts which three teams will be relegated, using data up to matchday 16 (21 D
 
 | Team | Position | Points | Regression + odds (headline) | Simulation + odds |
 |---|---|---|---|---|
-| **Ipswich** | 19 | 12 | **85%** | 71% |
+| **Ipswich** | 19 | 12 | **85%** | 70% |
 | **Crystal Palace** | 18 | 12 | **65%** | 55% |
 | **Coventry** | 15 | 16 | **60%** | 50% |
 | Sunderland | 16 | 14 | 31% | 38% |
-| Fulham | 17 | 13 | 18% | 34% |
+| Fulham | 17 | 13 | 17% | 34% |
 | Man United | 20 | 11 | 16% | 22% |
 
 All 20 teams: `model/results/odds/prediction_2026_27.csv`.
+
+## Dashboard
+
+![Relegation Watch dashboard](dashboard/linkedin.png)
+
+Download `dashboard/index.html` and open it in a browser. It is one self-contained file that works offline.
+Pick any team, switch between the two models, see what drives each prediction, and add points to see the chance recalculated.
+To rebuild it from the models: `.venv\Scripts\python dashboard\build.py`.
 
 ## How it works
 - **Regression:** learns from past teams' situations after 16 games (gap to safety, goal difference, shots on target share,
@@ -52,4 +60,5 @@ Data details and rebuild steps: `dataset/README.md`.
 
 ## Data
 Results, statistics and odds: football-data.co.uk. Remaining fixtures: Fantasy Premier League API.
+Map outline: Natural Earth (public domain).
 For analysis and learning only, not betting advice.

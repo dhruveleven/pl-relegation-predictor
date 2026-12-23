@@ -136,8 +136,11 @@ def outcome_probs(f, fixtures):
     return np.column_stack([hw, d, 1 - hw - d])
 
 
-def simulate(f, known, fixtures, drift=0.0, sims=10_000, seed=0):
-    """Play out the season `sims` times. Returns one row per team with P(relegated)."""
+def simulate(f, known, fixtures, drift=0.0, sims=10_000, seed=0, full=False):
+    """Play out the season `sims` times. Returns one row per team with P(relegated).
+
+    With full=True, also returns every simulated final position and points total (sims x teams).
+    """
     rng = np.random.default_rng(seed)
     teams = sorted(set(known.home_team) | set(known.away_team))
     tix = {t: i for i, t in enumerate(teams)}
@@ -179,5 +182,6 @@ def simulate(f, known, fixtures, drift=0.0, sims=10_000, seed=0):
 
     score = pts * 1e6 + gd * 1e3 + gf + rng.random(pts.shape) * 0.5
     rank = (-score).argsort(1).argsort(1) + 1
-    return pd.DataFrame({"team": teams, "points_now": now, "p_relegated": (rank >= 18).mean(0),
+    out = pd.DataFrame({"team": teams, "points_now": now, "p_relegated": (rank >= 18).mean(0),
                          "exp_points": pts.mean(0), "exp_position": rank.mean(0)})
+    return (out, rank, pts) if full else out

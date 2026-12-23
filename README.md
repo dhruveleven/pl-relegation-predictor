@@ -2,6 +2,8 @@
 
 Predicts which three teams will be relegated, using data up to matchday 16 (21 December 2026).
 
+**[Try the live dashboard](https://dhruveleven.github.io/pl-relegation-predictor/dashboard/)**
+
 ## Prediction
 
 | Team | Position | Points | Regression + odds (headline) | Simulation + odds |
@@ -17,9 +19,9 @@ All 20 teams: `model/results/odds/prediction_2026_27.csv`.
 
 ## Dashboard
 
-![Relegation Watch dashboard](dashboard/linkedin.png)
+[![Relegation Watch dashboard](dashboard/linkedin.png)](https://dhruveleven.github.io/pl-relegation-predictor/dashboard/)
 
-Download `dashboard/index.html` and open it in a browser. It is one self-contained file that works offline.
+Open it at https://dhruveleven.github.io/pl-relegation-predictor/dashboard/, or download `dashboard/index.html` to use it offline.
 Pick any team, switch between the two models, see what drives each prediction, and add points to see the chance recalculated.
 To rebuild it from the models: `.venv\Scripts\python dashboard\build.py`.
 
